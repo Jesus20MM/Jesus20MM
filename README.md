@@ -156,14 +156,6 @@ Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/Certi
 
 # Proyectos Destacados
 
-Aquí encontrarás algunos de los proyectos en los que he trabajado, algunos con mayor complejidad que otros, relacionados con Data Science, Machine Learning y análisis de datos con diferentes tecnologías.
-Los proyectos están segmentados en:
-- Python
-- SQL
-- Power BI
-- Excel
-
-
 
 
 
@@ -190,18 +182,6 @@ Lo que se propone es trabajar con dos ramas principales una llamada visualizaci�
 
 ---
 
-
- ### [Análisis de supermercado](https://github.com/Jesus20MM/SeuperMarket.git) 
-
-En curso...
-
-Descripción breve: En este proyecto se simula la solicitud de un cliente que requiere el análisis de datos de una cadena de supermercados en Estados Unidos. El cliente proporciona una idea general de sus necesidades, pero nos pide extraer el máximo valor posible del conjunto de datos. El objetivo es obtener información relevante mediante visualizaciones y aplicar algoritmos de machine learning para modelar los datos, generando así hallazgos que permitan aprovechar al máximo la información disponible.
-
-
-- 🔹 Logros y resultados: Uso de pipelines para la autimatización del flujo de trabajo, versionado del proyecto según objetivos para organizar y estructurar correctamente el trabajo, simulación de caso real.
-- 🔹 Tecnologías y habilidades usadas: Python, SQL, Power BI, Excel, machine learning .....
-- 🔹 Qué aprendí: Pipelineas para diferentes flujos ....
-- 🔹 Futuras mejoras: ....
 
 
 
@@ -280,48 +260,6 @@ Como herramienta principal se utiliza Facebook Prophet, un modelo aditivo diseñ
 ---
 
 
-### [Analisis demográfico en la CDMX](https://github.com/Jesus20MM/Proyecto-demografico.git)
-**Descripción breve:** Este proyecto básico de análisis geoespacial tiene como objetivo visualizar indicadores demográficos clave de la Ciudad de México, específicamente la densidad de población y la población total desglosada por género.
-
-Utilizando Python y bibliotecas como GeoPandas, Matplotlib y Folium, se procesaron datos geoespaciales y demográficos para generar mapas temáticos que permiten identificar patrones de distribución poblacional a nivel territorial.
-
-El enfoque estuvo centrado en producir visualizaciones claras y accesibles que sirvan como herramienta exploratoria para entender mejor la estructura demográfica de la ciudad. Estas visualizaciones permiten detectar zonas con alta densidad o concentración específica de hombres o mujeres, lo que puede resultar útil para la toma de decisiones en ámbitos como urbanismo, salud pública o planificación de servicios.
-
-
-- 🔹 **Logros y resultados:** Visualizaciones  con mapas corópleticos con matplotlib y follium. Una vez entendiendo la densidad de población se puede tomar desde decisiones gubernamentales hasta decisiones estratégicas para un producto determinado en alguna empresa. Por ejemplo, en dónde lanzar una tienda de motocicletas, tomando en cuenta que el género masculino usa más el producto
-- 🔹 **Tecnologías y habilidades usadas:** pandas, matplotlib, follium, geopandas, MySQL
-- 🔹 **Casos de uso:** Visualización espacial en la Ciudad de México
-- 🔹 **Qué aprendí:** Manejo de datos geoespaciales con diferentes librerías como follium, geopandas, scipy, etc, sistemas de referencia georreferenciados, comparar cómo se trabajo con Python y con Qgis, organizar las tablas correspondientes para hacer a la unión o merge de tablas y lograr la visualizacion
-- 🔹 **Futuras mejoras:** Analisis más robusto con múltiples indicadores 
----
-
-
-
-## SQL
-
-### [Limpieza de datos](https://github.com/Jesus20MM/Proyecto-limpieza.git)
-**Descripción breve:** Este proyecto sencillo consistió en la limpieza y preparación de una tabla con información de empleados proveniente de un archivo de Excel, con el objetivo de dejarla lista para futuros análisis más detallados.
-
-
-- 🔹 **Logros y resultados:** Obtuvimos una tabla completamente limpia y con los formatos correctos para su posterios uso en diferentes softwares de visualizacion o cualquier analisis que se requiera.
-- 🔹 **Tecnologías y habilidades usadas:** MySQL, limpieza, procedimiento almacenado, textos y fechas
-- 🔹 **Casos de uso:** Limpieza básica
-- 🔹 **Qué aprendí:** Uso de procedimiento almacenado, comparar el uso de MySQL contra pandas para limpieza de datos
-- 🔹 **Futuras mejoras:** Estructurar mejor el flujo de trabajo de la limpieza en MySQL
-
----
-
-
-### [Proyeccion de trabajos por IA](https://github.com/Jesus20MM/Proyecto-trabajos-por-IA.git)
-**Descripción breve:** En este mini proyecto se pretende dar informacion de alta calidad a partir de una tabla con informacion de empelos influenciados por la IA utilizando exclusivamente SQL y para su futuro análisis con alguna herramienta de visualización.
-
-
-- 🔹 *Resultados y logros:** Disponer de informacion clara para su posterior analsis
-- 🔹 **Tecnologías y habilidades usadas:** MySQL, procedimiento almacenado, uso de diferentes comandos para agrupacion de informacion relevante
-- 🔹 **Casos de uso:** Organizacion de información
-- 🔹 **Qué aprendí:** Usar diferentes comandos de MySQL
----
-
 
 
 
@@ -340,16 +278,6 @@ El análisis facilitó la identificación de patrones relevantes, como regiones 
 ---
 
 
-### [Análisis de datos financieros](https://github.com/Jesus20MM/Proyecto-an-lisis-financiero.git)
-**Descripción breve:** En este proyecto se desarrollaron dos reportes financieros: uno enfocado en los ingresos y otro en la utilidad de la empresa, con el objetivo de proporcionar una visión clara y precisa del estado financiero de la organización.
-La separación en dos reportes permitió abordar de forma específica y detallada cada uno de los indicadores clave, asegurando que la información solicitada por la empresa fuera completa, comprensible y alineada con sus necesidades de análisis.
-
-- 🔹 **Logros y resultados:** Se logró tener de dashboard de dos paneles completamente interactivo, resolver dificultades con relaciones entre tablas para obtener visualizaciones correctas, entender el contexto de la empresa con indicadorees clave para la toma de decisiones
-- 🔹 **Tecnologías y habilidades usadas:** Inteligencia de negocios, visualizaciones, dashboard, power query, filtros de top N, medidas basicas con DAX, formatos condicionales, relaciones básicas entre tablas, creación de matrices y gráficos combinados, botones de navegación (interacción entre reportes), optimización de reporte (con tarjeta nueva).
-- 🔹 **Casos de uso:** Identificar beneficios de la compañia
-- 🔹 **Qué aprendí:** Conceptos generales de finanzas, uso de medidas con DAX.
-
----
 
 
 
@@ -364,42 +292,6 @@ Se utilizaron herramientas de análisis y visualización para identificar patron
 
 ---
 
-
-### [Análisis de satisfacción de clientes](https://github.com/Jesus20MM/Proyecto-satisfaccion-de-clientes.git)
-**Descripción breve:** En este proyecto guiado se pretende analizar la eficiencia y satisfacción de los consumidores a partir de los tickets de diferentes departamentos de una empresa de tecnología.
-
-- 🔹 **Logros y resultados:** Se logró segmentar por región y país las ventas, utilidad y margen de la empresa. Con esta información se podría tomar decisiones estrategicas del área de mejora de la empresa por región. 
-- 🔹 **Tecnologías y habilidades usadas:** Básicos de lenguaje M, creación de tabla calendario, limpieza de datos con power query, modelo estrella (tabla de hechos y dimensiones), optimización de tablas, bookmarks.
-- 🔹 **Casos de uso:** Identificar satisfacción del cliente 
-- 🔹 **Qué aprendí:** Limpieza con power query, medidas con DAX, creación de tablas calendario para su uso completo en visualizaciones, optimización de visualizaciones y modelo.
-
----
-
-
-
-
-
-
-
-## [Excel](https://github.com/Jesus20MM/Proyectos-excel.git)
-
-En este repositorio encontrarás mis proyectos hechos en Excel. Estos proyectos son equivalentes a los proyectos hechos en Power BI (mismos datos), pero se intentaron replicar en Excel para ver las similitudes entre las dos herramientas. En particular los proyectos son: Análisis de ventas de una empresa de electrónica, Análisis de datos financieros y Reporte de producción
-
-
-
-
-### [Ejercicios de programación Python](https://github.com/Jesus20MM/LogicaEjercicios.git)
-
-### [Ejercicios de Python para ciencia de datos](https://github.com/Jesus20MM/python-para-ciencia-de-datos.git)
-
-### [Ejercicios de Machine Learning y Deep learning](https://github.com/Jesus20MM/Machine-Leaarning-techniques.git)
-
-### [Ejercicios de SQL](https://github.com/Jesus20MM/Ejercicios-SQL.git)
-
-**Descripción breve:** En estos repositorios tengo diferentes ejercicios y desafios de técnicas de machine learning, deep learning, lógica con Python, Python para ciencia de datos y SQL.
-
-
----
 
 
 

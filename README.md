@@ -25,7 +25,7 @@ Mi CV y carta de presentación lo puedes encontrar en: (https://github.com/Jesus
 
 🏡 Vivo en Estado de México, México.  
 
-📚 Formación autodidácta y profesionalizante: Codificando Bits (especialidad en ciencia de datos y series de tiempo), DataCamp (científico de machine learning), Udemy (múltiples habilidades y tecnologías). También poseo dos diplomados en ciencia de datos e IA por la UNAM y el TecNM.
+📚 Formación autodidácta y profesionalizante: Codificando Bits (especialidad en ciencia de datos y series de tiempo), DataCamp (científico de machine learning), Udemy (múltiples habilidades y tecnologías). También poseo dos diplomados en ciencia de datos e IA por la UNAM y el TecNM. Adicionalmente, he tomado cursos especializados relativos a estadística y series de tiempo durante mi formación como físico.
 
 📔 Lenguas: Inglés B2 inicial (estudiado en Quick learning)
 

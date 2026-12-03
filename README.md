@@ -21,13 +21,13 @@ Mi CV y carta de presentación lo puedes encontrar en: (https://github.com/Jesus
 
 🎓 Estudios: Licenciado en Física por la Universidad Autónoma Metropolitana (CDMX), con tesis y servicio social en el área de datos, bajo la supervisión de un doctor en el área de ciencia de datos y modelado de sistemas complejos de la Universidad Autónoma Metropolitana.
 
-🚀 Motivación: Apasionado por la ciencia de datos y el aprendizaje automático desde 2022.  
+🚀 Motivación: Apasionado por la ciencia de datos y el aprendizaje automático desde 2022. Y apasionado por aprender desde siempre.
 
 🏡 Vivo en Estado de México, México.  
 
-📚 Formación autodidácta y profesionalizante: DataCamp (científico de machine learning), Coursera (especialidad en machine learning) y Udemy (múltiples habilidades y tecnologías). También poseo un diplomado en ciencia de datos por el Tecnológico Nacional de México y un taller de 120 horas de inteligencia artificial por la UNAM.
+📚 Formación autodidácta y profesionalizante: Codificando Bits (especialidad en ciencia de datos y series de tiempo), DataCamp (científico de machine learning), Udemy (múltiples habilidades y tecnologías). También poseo dos diplomados en ciencia de datos e IA por la UNAM y el TecNM.
 
-📔 Lenguas: Inglés B1 (en progreso) por Quick Learning
+📔 Lenguas: Inglés B2 inicial (estudiado en Quick learning)
 
 
 

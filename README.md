@@ -136,7 +136,7 @@ Busco integrarme a un equipo de datos donde pueda generar valor mediante la apli
 
 ## Habilidades Blandas
 
-- 🧠 Pensamiento analítico y abstracto (por mis estudios superiores)
+- 🧠 Pensamiento analítico y abstracto (por mi perfil en ciencias)
 
 - ❕ Proactividad (he formado equipos tanto para estudio como para proyectos de consultoría independiente)
 

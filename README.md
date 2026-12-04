@@ -39,7 +39,7 @@ Mi CV y carta de presentación lo puedes encontrar en: (https://github.com/Jesus
 Me llamo Jesús, tengo 24 años y tengo más de un año de experiencia como Analista BI y proyectos relativos al área de datos tanto personales como en consultoría independiente donde he podido monetizar mis servicios de analítica.
 
 
-Me identifico con el perfil de Analytics Engineer, con un marcado interés y una sólida formación en aprendizaje automático y ciencia de datos. Mi formación como físico me ha proporcionado bases matemáticas robustas, pensamiento estructurado, una sólida capacidad de análisis y resolución de problemas. Aspiro a desarrollarme profesionalmente como Data Scientist Jr., aportando mis conocimientos analíticos y técnicos, así como mi experiencia profesional para contribuir en las distintas etapas del ciclo de vida de los proyectos de datos.
+Me identifico con el perfil de Analytics Engineer, con un marcado interés y una sólida formación en aprendizaje automático y ciencia de datos. Mi formación como físico me ha proporcionado bases matemáticas robustas, pensamiento estructurado, una sólida capacidad de análisis y resolución de problemas. Aspiro a desarrollarme profesionalmente como Data Scientist Jr., aportando mis conocimientos analíticos y técnicos, así como mi experiencia profesional para contribuir en las distintas etapas del ciclo de vida de los proyectos de datos gracias a mi experiencia profesional previa en distintos puntos de un proyecto de datos.
 
 
 Tengo experiencia práctica trabajando con:

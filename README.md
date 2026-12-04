@@ -161,7 +161,7 @@ Busco integrarme a un equipo de datos donde pueda generar valor mediante la apli
 - ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white) Cursos de Python, Programación, SQL, Power BI, Git y Github, Proyectos guiados, Airflow, etc.
 
 
-Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/Certificaciones.git)
+Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/CertificacionesJesus.git)
 
 
 

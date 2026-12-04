@@ -121,6 +121,7 @@ Busco integrarme a un equipo donde pueda generar valor mediante la aplicación d
 | ![Storytelling y Comunicación](https://img.shields.io/badge/Storytelling%20y%20Comunicaci%C3%B3n-FF6F00?style=for-the-badge) | 🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜ 80% |
 | ![Series de Tiempo](https://img.shields.io/badge/Series%20de%20Tiempo-1E90FF?style=for-the-badge) | 🔵🔵🔵🔵🔵🔵🔵⬜⬜⬜ 70% |
 | ![IA Generativa y Agéntica](https://img.shields.io/badge/IA%20Generativa%20y%20Ag%C3%A9ntica-8A2BE2?style=for-the-badge) | 🟠🟠🟠🟠🟠🟠⬜⬜⬜⬜ 60% |
+| ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) | 🔵🔵🔵🔵🔵🔵⬜⬜⬜⬜ 60% |
 | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | 🟠🟠🟠🟠🟠⬜⬜⬜⬜⬜ 50% |
 | ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-800080?style=for-the-badge&logo=pytorch&logoColor=white) | 🟣🟣🟣🟣⬜⬜⬜⬜⬜⬜ 40% |
 | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) | 🟠🟠🟠🟠⬜⬜⬜⬜⬜⬜ 40% |
@@ -135,21 +136,21 @@ Busco integrarme a un equipo donde pueda generar valor mediante la aplicación d
 
 ## Habilidades Blandas
 
-- 🧠 Pensamiento analítico y abstracto (por mis estudios científicos)
+- 🧠 Pensamiento analítico y abstracto (por mis estudios superiores)
 
-- ❕ Proactividad (he contactado y formado un equipo de estudio de ciencia de datos para llevar a cabo proyectos y cursos)
+- ❕ Proactividad (he formado equipos tanto para estudio como para proyectos de consultoría independiente)
 
-- 📢 Comunicación efectiva (en reuniones con mi equipo colaborativo)
+- 📢 Comunicación efectiva (he liderado reuniones técnicas y no técnicas por mi habilidad reconocida para comunicar con eficiencia)
 
-- 🤝 Trabajo en equipo y colaboración (con mi equipo colaborativo)
+- 🤝 Trabajo en equipo y colaboración (he trabajado con equipos técnicos y clientes eficientemente en mis experiencias profesionales)
 
-- ⏰ Gestión del tiempo y organización (desde 2022 he estudiado de forma autodidacta y eficiente, optimizando el tiempo de forma estratégica)
+- ⏰ Gestión del tiempo y organización (desde 2022 he estudiado de forma autodidacta y eficiente, optimizando el tiempo de forma estratégica para alcanzar mis objetivos. Profesionalmente gestiono el tiempo según las necesidades de cada tarea y proyecto para cumplir con los entregables en tiempo y forma)
 
-- 🧘 Curiosidad y aprendizaje continuo (apasionado desde las ciencias hasta la tecnología, siempre aprendiendo nuevas tecnologías y profundizando en las actuales)
+- 🧘 Curiosidad y aprendizaje continuo (apasionado desde las ciencias hasta la tecnología, siempre aprendiendo nuevas tecnologías, metodologías y profundizando en las actuales)
 
-- 🧩 Resolución de problemas (desde problemas científicos hasta tecnológicos, enfrentándome con datos sucios, desbalanceados, etc.)
+- 🧩 Resolución de problemas (desde problemas científicos hasta tecnológicos, enfrentándome con datos sucios, desbalanceados, inconsistencias, bugs en producción, etc.)
 
-- 🧠 Toma de decisiones basada en evidencia (capacidad de transformar el análisis en insights accionables, evitando quedarse únicamente en la complejidad técnica)
+- 🧠 Toma de decisiones basada en evidencia (capacidad de transformar el análisis en insights accionables, evitando quedarse únicamente en la complejidad técnica. Profesionalmente he realizado presentaciones y dashboards, desde estabilizar la fuente hasta mostrar dashboards y o presentaciones con insights claros para las personas no técnicas)
 
 
 

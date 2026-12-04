@@ -90,9 +90,13 @@ Asimismo, he sido responsable del mantenimiento y mejora continua de estos proce
 **Entre los proyectos profesionales más relevantes se encuentran:**
 
 a. Diseñé y automaticé una presentación de negocios para estudiar y monitorear a la competencia para mejorar la toma de decisiones operativas al momento de medirnos con ella
+
 b. Lideré dos dashboards, uno dedicado a documentar información del área de datos para tener trazabilidad y otro dedicado a monitorear a la competencia de un Marketplace para medirnos en precio, posicionamiento, etc. y tomar decisiones operativas dinámicamente.
+
 c. Mejoré y automaticé procesos con Python y Airflow para liberar tiempo manual en distintos procesos.
+
 d. Generación de reportes estratégicos como históricos de venta, para identificar a la competencia, para mapear reglas de negocio, alertas de negocio, entre otros. Asimismo, integré estadística en dichos reportes y dashboards. 
+
 e. Generaba insights recurrentes a partir de análisis previamente creados y dashboards para la racionabilidad oportuna. 
 
 

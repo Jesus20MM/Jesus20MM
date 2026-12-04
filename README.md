@@ -42,46 +42,74 @@ Me llamo Jesús, tengo 24 años y tengo más de un año de experiencia como Anal
 Me identifico con el perfil de Analytics Engineer, con un marcado interés y una sólida formación en aprendizaje automático y ciencia de datos. Mi formación como físico me ha proporcionado bases matemáticas robustas, pensamiento estructurado, una sólida capacidad de análisis y resolución de problemas. Aspiro a desarrollarme profesionalmente como Data Scientist Jr., aportando mis conocimientos analíticos y técnicos, así como mi experiencia profesional para contribuir en las distintas etapas del ciclo de vida de los proyectos de datos gracias a mi experiencia profesional previa en distintos puntos de un proyecto de datos.
 
 
-Tengo experiencia práctica y profesional trabajando con:
+Tengo experiencia práctica y profesional trabajando con las siguientes herramientas y tecnologías:
 
-- Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn).
+- **Python (Pandas, NumPy, Scikit-learn, Matplotlib y Seaborn):** Experiencia en el desarrollo y gestión de repositorios completos, así como en la colaboración con equipos técnicos para la implementación de proyectos de análisis de datos.
 
-- SQL para análisis y manejo de bases de datos. Además de modelar datos profesionalmente.
+- **SQL (análisis y modelado de datos):** Experiencia en el diseño y construcción de modelos de datos, incluyendo esquemas estrella y copo de nieve, así como modelos personalizados según los requerimientos de cada proyecto.
 
-- Power BI para visualización interactiva que he utilizados en mis proyectos de consultoría. Adicionalmente he trabajado con Grafana profesionalmente.
+- **Power BI y Grafana (visualización de datos):** Experiencia en la creación de dashboards interactivos para proyectos de consultoría independiente. Asimismo, he utilizado Grafana en entornos profesionales para el desarrollo de tableros de monitoreo y visualización de información.
 
-- Git y GitHub para control de versiones en proyectos reales empresariales.
+- **Git y GitHub (control de versiones):** Experiencia en el uso de sistemas de control de versiones en proyectos empresariales reales, incluyendo la gestión de repositorios, colaboración en equipo, resolución de bugs y mantenimiento de código.
 
-- Machine learning (regresión, clasificación, segmentación, optimización, preprocesamiento, EDA, etc).
+- **Machine Learning y analítica avanzada:** Aplicación de técnicas de regresión, clasificación, segmentación, optimización, preprocesamiento de datos y análisis exploratorio (EDA) en proyectos personales, siguiendo buenas prácticas para desarrollar soluciones basadas en datos y responder preguntas puntuales.
 
-- Airflow (orquestación y gestión de procesos empresariales).
+- **Apache Airflow (orquestación de procesos):** Experiencia profesional en la orquestación y automatización de flujos de trabajo, implementando procesos de datos bajo buenas prácticas de desarrollo y gestión de procesos.
 
-- Consumo de APIs (consumo y mantenimiento de procesos de API de un Marketplace).
+- **Consumo e integración de APIs:** Experiencia en el análisis, consumo e ingeniería inversa de APIs de marketplaces para extraer información de tiendas, automatizar la recopilación de datos y desarrollar análisis competitivos de mercado.
 
-- Series de tiempo (tratamiento de series de tiempo, análisis descriptivos con series de tiempo).
+- **Análisis de series de tiempo:** Experiencia en el procesamiento, transformación y análisis descriptivo de series temporales mediante distintas técnicas aplicadas en proyectos personales.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 He participado en múltiples proyectos que se pueden clasificar en tres grandes segmentos: **profesionales, de consultoría y personales**.
 
 1. Proyectos profesionales
 
-He desarrollado soluciones de datos de principio a fin, incluyendo procesos ETL, reportes, dashboards y presentaciones ejecutivas, con el objetivo de garantizar información confiable, accesible y de calidad que contribuya a la toma de decisiones estratégicas, tanto a nivel descriptivo como prescriptivo.
+He desarrollado soluciones de datos de principio a fin, incluyendo procesos ETL, reportes, dashboards y presentaciones ejecutivas, con el objetivo de garantizar información confiable, accesible y de calidad que contribuya a la toma de decisiones estratégicas, tanto a nivel operativo, descriptivo y prescriptivo.
 
 Mi experiencia abarca desde la identificación, construcción y diseño de fuentes de información, hasta la transformación de datos y la presentación de resultados mediante herramientas que facilitan su consulta e interpretación por distintos perfiles de usuarios.
 
-Adicionalmente, he integrado capacidades analíticas e inteligencia de negocio en mis soluciones, incorporando métodos estadísticos, analítica descriptiva y analítica avanzada para transformar los datos en hallazgos relevantes, identificar patrones y tendencias, generar conocimiento accionable y aportar mayor profundidad al proceso de toma de decisiones.
+Adicionalmente, he integrado capacidades analíticas e inteligencia de negocio en mis soluciones, incorporando estadística, analítica descriptiva y analítica avanzada para transformar los datos en hallazgos relevantes, identificar patrones y tendencias, generar conocimiento accionable y aportar mayor profundidad al proceso de toma de decisiones.
 
 Todo ello, implementando buenas prácticas de desarrollo, optimización de procesos y automatización.
 
 Asimismo, he sido responsable del mantenimiento y mejora continua de estos procesos, atendiendo incidencias en ambientes productivos, corrigiendo errores, optimizando flujos de información y automatizando tareas para incrementar la calidad, confiabilidad y eficiencia de la reportería.
 
-**Entre los proyectos más relevantes se encuentran:**
-a. 
+**Entre los proyectos profesionales más relevantes se encuentran:**
+
+a. Diseñé y automaticé una presentación de negocios para estudiar y monitorear a la competencia para mejorar la toma de decisiones operativas al momento de medirnos con ella
+b. Lideré dos dashboards, uno dedicado a documentar información del área de datos para tener trazabilidad y otro dedicado a monitorear a la competencia de un Marketplace para medirnos en precio, posicionamiento, etc. y tomar decisiones operativas dinámicamente.
+c. Mejoré y automaticé procesos con Python y Airflow para liberar tiempo manual en distintos procesos.
+d. Generación de reportes estratégicos como históricos de venta, para identificar a la competencia, para mapear reglas de negocio, alertas de negocio, entre otros. Asimismo, integré estadística en dichos reportes y dashboards. 
+e. Generaba insights recurrentes a partir de análisis previamente creados y dashboards para la racionabilidad oportuna. 
+
 
 3. Consultoría independiente
 
+He creado y desarrollado dos proyectos de inteligencia de negocios para atender dos necesidades; restaurantes pequeños-medianos y ofrecer servicios financieros personalizados. Todo esto basado en modelos BI para generar inteligencia en ambos escenarios. 
+
+Ambos proyectos en crecimiento con un par de clientes activos. Uno de estos proyectos lo trabajo en equipo.
+
 4. Personales
 
+En mis proyectos personales intento aplicar técnicas de analítica avanzada para llevar mis proyectos profesionales al siguiente nivel, machine learning, series de tiempo y estadística aplicada. Algunos de mis proyectos con este enfoque son:
 
+a. Riesgo crediticio: He estudiado morosos, tasas de interés y segmentación de clientes aplicando modelos, midiéndolos y ajustando su comportamiento según escenarios puntuales y coste en el negocio (simulación).
+
+
+Asimismo, para mis proyectos, sigo buenas prácticas de trabajo desde levantar el requerimiento, pasando por la experimentación hasta ponerlo en producción y monitorear la solución, siguiendo metodologías robustas para ciencia de datos.
 
 
 Objetivo profesional.

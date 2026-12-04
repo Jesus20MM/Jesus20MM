@@ -138,7 +138,7 @@ Busco integrarme a un equipo de datos donde pueda generar valor mediante la apli
 
 - 🧠 Pensamiento analítico y abstracto (por mi perfil en ciencias)
 
-- ❕ Proactividad (he formado equipos tanto para estudio como para proyectos de consultoría independiente)
+- ❕ Proactividad (he formado equipos tanto para estudio como para proyectos de consultoría independiente, así como en la planeación y ejecución de proyectos empresariales)
 
 - 📢 Comunicación efectiva (he liderado reuniones técnicas y no técnicas por mi habilidad reconocida para comunicar con eficiencia)
 
@@ -150,7 +150,7 @@ Busco integrarme a un equipo de datos donde pueda generar valor mediante la apli
 
 - 🧩 Resolución de problemas (desde problemas científicos hasta tecnológicos, enfrentándome con datos sucios, desbalanceados, inconsistencias, bugs en producción, etc.)
 
-- 🧠 Toma de decisiones basada en evidencia (capacidad de transformar el análisis en insights accionables, evitando quedarse únicamente en la complejidad técnica. Profesionalmente he realizado presentaciones y dashboards, desde estabilizar la fuente hasta mostrar dashboards y o presentaciones con insights claros para las personas no técnicas)
+- 🧠 Toma de decisiones basada en evidencia (capacidad de transformar el análisis en insights accionables, evitando quedarse únicamente en la complejidad técnica. Profesionalmente he realizado presentaciones y dashboards, desde estabilizar la fuente, pasando por la orquestación, hasta mostrar dashboards y o presentaciones con insights claros para las personas no técnicas y técnicas)
 
 
 

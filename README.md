@@ -60,13 +60,26 @@ Tengo experiencia práctica y profesional trabajando con:
 
 - Series de tiempo (tratamiento de series de tiempo, análisis descriptivos con series de tiempo).
 
-He trabajado el múltiples proyectos divididos en 3 segmentos; profesionales, de consultoría y personales.
+He participado en múltiples proyectos que se pueden clasificar en tres grandes segmentos: **profesionales, de consultoría y personales**.
 
-1. Profesionales  
+1. Proyectos profesionales
 
-2. Consultoría independiente
+He desarrollado soluciones de datos de principio a fin, incluyendo procesos ETL, reportes, dashboards y presentaciones ejecutivas, con el objetivo de garantizar información confiable, accesible y de calidad que contribuya a la toma de decisiones estratégicas, tanto a nivel descriptivo como prescriptivo.
 
-3. Personales
+Mi experiencia abarca desde la identificación, construcción y diseño de fuentes de información, hasta la transformación de datos y la presentación de resultados mediante herramientas que facilitan su consulta e interpretación por distintos perfiles de usuarios.
+
+Adicionalmente, he integrado capacidades analíticas e inteligencia de negocio en mis soluciones, incorporando métodos estadísticos, analítica descriptiva y analítica avanzada para transformar los datos en hallazgos relevantes, identificar patrones y tendencias, generar conocimiento accionable y aportar mayor profundidad al proceso de toma de decisiones.
+
+Todo ello, implementando buenas prácticas de desarrollo, optimización de procesos y automatización.
+
+Asimismo, he sido responsable del mantenimiento y mejora continua de estos procesos, atendiendo incidencias en ambientes productivos, corrigiendo errores, optimizando flujos de información y automatizando tareas para incrementar la calidad, confiabilidad y eficiencia de la reportería.
+
+**Entre los proyectos más relevantes se encuentran:**
+a. 
+
+3. Consultoría independiente
+
+4. Personales
 
 
 

@@ -113,19 +113,19 @@ Busco integrarme a un equipo donde pueda generar valor mediante la aplicación d
 | Tecnología o habilidad | Nivel |
 |------------------------|-------|
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | 🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜ 85% |
-| ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge) | 🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜ 75% |
-| ![Estadística y Probabilidad](https://img.shields.io/badge/Estadística%20y%20Probabilidad-4CAF50?style=for-the-badge&logo=chart-bar&logoColor=white) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 75% |
-| ![SQL y modelado de datos](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white) | 🟥🟥🟥🟥🟥🟥🟥⬜⬜⬜ 75% |
-| ![Power BI y modelado de dashboards](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white) | 🟨🟨🟨🟨🟨🟨🟨⬜⬜⬜ 75% |
-| ![Inglés](https://img.shields.io/badge/Inglés-1E90FF?style=for-the-badge&logo=amazonaws&logoColor=white) | B2 inicial-intermedio |
-| ![Storytelling y comunicación](https://img.shields.io/badge/Storytelling-FF6F00?style=for-the-badge) | 🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜  80% |
-| ![Series de Tiempo](https://img.shields.io/badge/Series%20de%20Tiempo-1E90FF?style=for-the-badge&logo=clockify&logoColor=white) | 🔵🔵🔵🔵🔵🔵🔵⬜⬜⬜ 70% |
-| ![Inteligencia artificial generativa y agéntica](https://img.shields.io/badge/Prompt%20Engineer-FFA500?style=for-the-badge&logo=chatgpt&logoColor=white) | 🟠🟠🟠🟠🟠🟠⬜⬜⬜⬜ 60% |
+| ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white) | 🟧🟧🟧🟧🟧🟧🟧⬜⬜⬜ 75% |
+| ![Estadística Aplicada](https://img.shields.io/badge/Estad%C3%ADstica%20Aplicada-4CAF50?style=for-the-badge) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 75% |
+| ![SQL y Modelado de Datos](https://img.shields.io/badge/SQL%20y%20Modelado%20de%20Datos-CC2927?style=for-the-badge) | 🟥🟥🟥🟥🟥🟥🟥⬜⬜⬜ 75% |
+| ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) | 🟨🟨🟨🟨🟨🟨🟨⬜⬜⬜ 75% |
+| ![Inglés](https://img.shields.io/badge/Ingl%C3%A9s-1E90FF?style=for-the-badge) | B2 inicial-intermedio |
+| ![Storytelling y Comunicación](https://img.shields.io/badge/Storytelling%20y%20Comunicaci%C3%B3n-FF6F00?style=for-the-badge) | 🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜ 80% |
+| ![Series de Tiempo](https://img.shields.io/badge/Series%20de%20Tiempo-1E90FF?style=for-the-badge) | 🔵🔵🔵🔵🔵🔵🔵⬜⬜⬜ 70% |
+| ![IA Generativa y Agéntica](https://img.shields.io/badge/IA%20Generativa%20y%20Ag%C3%A9ntica-8A2BE2?style=for-the-badge) | 🟠🟠🟠🟠🟠🟠⬜⬜⬜⬜ 60% |
 | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | 🟠🟠🟠🟠🟠⬜⬜⬜⬜⬜ 50% |
 | ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-800080?style=for-the-badge&logo=pytorch&logoColor=white) | 🟣🟣🟣🟣⬜⬜⬜⬜⬜⬜ 40% |
 | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) | 🟠🟠🟠🟠⬜⬜⬜⬜⬜⬜ 40% |
-| ![Analítica geoespacial](https://img.shields.io/badge/Analítica%20Geoespacial-FFA500?style=for-the-badge&logo=qgis&logoColor=white) | 🟠🟠🟠🟠⬜⬜⬜⬜⬜⬜ 40% |
-| ![Tecnologías en la nube](https://img.shields.io/badge/Tecnologías%20en%20la%20nube-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)  | 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 30% |
+| ![Analítica Geoespacial](https://img.shields.io/badge/Anal%C3%ADtica%20Geoespacial-589632?style=for-the-badge&logo=qgis&logoColor=white) | 🟠🟠🟠🟠⬜⬜⬜⬜⬜⬜ 40% |
+| ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) | 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 30% |
 
 
 

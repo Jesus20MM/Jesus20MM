@@ -36,34 +36,44 @@ Mi CV y carta de presentación lo puedes encontrar en: (https://github.com/Jesus
  <p>
 
 
-Me llamo Jesús, tengo 23 años y he trabajado activamente estos años en adquirir y aplicar habilidades clave de ciencia de datos en proyectos personales y colaborativos, ganando así, experiencia práctica.
+Me llamo Jesús, tengo 24 años y tengo más de un año de experiencia como Analista BI y proyectos relativos al área de datos tanto personales como en consultoría independiente donde he podido monetizar mis servicios de analítica.
 
-Me encanta analizar datos para extraer información estratégica y generar valor. Me identifico con el perfil de Data Scientist Jr., con un fuerte interés en machine learning y fuertes bases en matemáticas gracias a mi formación como físico. Aspiro a desarrollarme como científico de datos o analista de datos, combinando mi formación científica con soluciones tecnológicas que generen impacto real en el negocio o entorno del proyecto.
+
+Me identifico con el perfil de Analytics Engineer, con un marcado interés y una sólida formación en aprendizaje automático y ciencia de datos. Mi formación como físico me ha proporcionado bases matemáticas robustas, pensamiento estructurado, una sólida capacidad de análisis y resolución de problemas. Aspiro a desarrollarme profesionalmente como Data Scientist Jr., aportando mis conocimientos analíticos y técnicos, así como mi experiencia profesional para contribuir en las distintas etapas del ciclo de vida de los proyectos de datos.
+
 
 Tengo experiencia práctica trabajando con:
 
-- Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
+- Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn).
 
-- SQL para análisis y manejo de bases de datos
+- SQL para análisis y manejo de bases de datos.
 
-- Power BI para visualización interactiva de datos
+- Power BI para visualización interactiva que he utilizados en mis proyectos de consultoría. Adicionalmente he trabajado con Grafana profesionalmente.
 
-- Git y GitHub para control de versiones
+- Git y GitHub para control de versiones en proyectos reales empresariales.
 
-- Machine learning (regresión, clasificación, conglomerados, optimización, etc)
+- Machine learning (regresión, clasificación, segmentación, optimización, preprocesamiento, EDA, etc).
 
-Tengo múltiples proyectos hechos en Python, SQL, Power BI y Excel sobre análisis de datos. Te invito a verlos en la sección correspondiente más abajo y en sus respectivos repositorios. Adicionalmente, tengo otros conocimientos teóricos como machine learning, deep learning, estadística y probabilidad, fundamentos de series de tiempo, finanzas básicas, fundamentos de POO, fundamentos de BigQuery y looker studio, entre otros. Además, me encuentro en permanente formación autodidácta con cursos y rutas personalizadas que he diseñado, con alto compromiso y dedicación en mi aprendizaje y proyectos. Cabe mencionar que esto es el trabajo de 3 años de preparación y no de un día para otro.
+- Airflow (orquestación y gestión de procesos empresariales).
 
-Actualmente, estoy desarrollando proyectos de:
+- Consumo de APIs (consumo y mantenimiento de procesos de API de un Marketplace).
 
-- Estudio de clientes de banco (morosos, segmentación, tasas de interés)
-- Análisis de supermercado (simulación de caso real)
+- Series de tiempo (tratamiento de series de tiempo, análisis descriptivos con series de tiempo).
+
+He trabajado el múltiples proyectos divididos en 3 segmentos; profesionales, de consultoría y personales.
+
+1. Profesionales  
+
+2. Consultoría independiente
+
+3. Personales
+
+
 
 
 Objetivo profesional.
 
-Busco integrarme en un equipo donde pueda aplicar mis habilidades en Python, machine learning y visualización para resolver problemas reales de negocio, continuar aprendiendo y creciendo con proyectos desafiantes.
-
+Busco integrarme a un equipo donde pueda generar valor mediante la aplicación de mis habilidades técnicas, conocimientos analíticos y experiencia profesional, contribuyendo activamente en las distintas etapas del ciclo de vida de los proyectos de datos y al desarrollo de soluciones que impulsen la toma de decisiones.
 
 
 

@@ -97,7 +97,7 @@ c. Mejoré y automaticé procesos con Python y Airflow para liberar tiempo manua
 
 d. Generación de reportes estratégicos como históricos de venta, para identificar a la competencia, para mapear reglas de negocio, alertas de negocio, entre otros. Asimismo, integré estadística en dichos reportes y dashboards. 
 
-e. Generaba insights recurrentes a partir de análisis previamente creados y dashboards para la racionabilidad oportuna. 
+e. Generaba insights recurrentes a partir de análisis previamente creados y dashboards para la accionabilidad oportuna. 
 
 
 3. Consultoría independiente

@@ -46,7 +46,7 @@ Tengo experiencia práctica y profesional trabajando con:
 
 - Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn).
 
-- SQL para análisis y manejo de bases de datos.
+- SQL para análisis y manejo de bases de datos. Además de modelar datos profesionalmente.
 
 - Power BI para visualización interactiva que he utilizados en mis proyectos de consultoría. Adicionalmente he trabajado con Grafana profesionalmente.
 

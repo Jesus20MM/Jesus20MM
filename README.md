@@ -73,7 +73,7 @@ He trabajado el múltiples proyectos divididos en 3 segmentos; profesionales, de
 
 Objetivo profesional.
 
-Busco integrarme a un equipo donde pueda generar valor mediante la aplicación de mis habilidades técnicas, conocimientos analíticos y experiencia profesional, contribuyendo activamente en las distintas etapas del ciclo de vida de los proyectos de datos y al desarrollo de soluciones que impulsen la toma de decisiones.
+Busco integrarme a un equipo de datos donde pueda generar valor mediante la aplicación de mis habilidades técnicas, conocimientos analíticos y experiencia profesional, contribuyendo activamente en las distintas etapas del ciclo de vida de los proyectos de datos y al desarrollo de soluciones que impulsen la toma de decisiones.
 
 
 

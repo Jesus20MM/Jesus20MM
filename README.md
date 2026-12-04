@@ -156,11 +156,9 @@ Busco integrarme a un equipo donde pueda generar valor mediante la aplicación d
 
 
 # Formacion autodidácta y continua
-- ![Datacamp](https://img.shields.io/badge/Datacamp-05192D?style=for-the-badge&logo=datacamp&logoColor=03E860) Carrera de científico de machine learning y cursos de finanzas
-- ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white) Cursos de Python, Machine Learning, deep learning, SQL, Power BI, Git y Github, Proyectos guiados, estadística, etc.
-- ![Platzi](https://img.shields.io/badge/Platzi-98CA3F?style=for-the-badge&logo=Platzi&logoColor=white) Cursos de Python, inglés, programación básica
-- ![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=Coursera&logoColor=white) Especialidad en machine learning y algunos cursos de finanzas
-- ![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06) Práctica de ejercicios de SQL, pandas, etc
+- ![Codificando Bits](https://img.shields.io/badge/Codificando%20Bits-05192D?style=for-the-badge) Especialización en ciencia de datos y series de tiempo
+- ![Datacamp](https://img.shields.io/badge/Datacamp-05192D?style=for-the-badge&logo=datacamp&logoColor=03E860) Especialización en Machine Learning
+- ![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white) Cursos de Python, Programación, SQL, Power BI, Git y Github, Proyectos guiados, Airflow, etc.
 
 
 Mis certificaciones las puedes encontrar en: (https://github.com/Jesus20MM/Certificaciones.git)

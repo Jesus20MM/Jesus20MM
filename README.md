@@ -1,4 +1,4 @@
-La versión en español de este repositorio la pueden encontrar en: (https://github.com/Jesus20MM/CV_Jesus_munguia_moreno.git)
+La versión en español de este repositorio la pueden encontrar en: (https://github.com/Jesus20MM/Jesus20MMSpanish.git)
 
 
 # 👋 Hello, Welcome to My Profile!
